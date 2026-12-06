@@ -1,0 +1,12 @@
+# Runtime dependencies for this repository.
+#
+# There are none yet. All current content is documentation.
+#
+# Rules for adding a dependency:
+# - Add it only when code in this repository actually imports it.
+# - Prefer the Python standard library where it is reasonable.
+# - Pin a minimum compatible version and note which module needs it.
+# - If a module grows its own dependencies, give that module its own
+#   requirements file and reference it from its README.
+#
+# Target interpreter: Python 3.11+
