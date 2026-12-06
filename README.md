@@ -6,7 +6,7 @@ A hands-on engineering portfolio focused on building reliable AI-enabled softwar
 
 This repository documents my development into an Applied AI Engineer. The guiding principle is **software engineer first, AI engineer second**: AI components are only as reliable as the software, data, tests, and evaluations around them.
 
-The repository grows as I actually learn and build. Empty directories are capability areas I have not started yet. Nothing here is presented as complete unless the code, tests, and evidence are in the repository.
+The repository grows as I learn and build. Empty directories are capability areas I have not started yet. Nothing here is presented as complete unless the code, tests, and evidence are in the repository.
 
 ## Current Focus
 
